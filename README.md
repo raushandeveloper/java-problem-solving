@@ -10,6 +10,7 @@
 | [0835-image-overlap](https://github.com/raushandeveloper/java-problem-solving/tree/master/0835-image-overlap) |
 | [0877-stone-game](https://github.com/raushandeveloper/java-problem-solving/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/raushandeveloper/java-problem-solving/tree/master/1140-stone-game-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/raushandeveloper/java-problem-solving/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/raushandeveloper/java-problem-solving/tree/master/1254-number-of-closed-islands) |
 | [1352-product-of-the-last-k-numbers](https://github.com/raushandeveloper/java-problem-solving/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/raushandeveloper/java-problem-solving/tree/master/1357-apply-discount-every-n-orders) |
@@ -161,6 +162,7 @@
 |  |
 | ------- |
 | [1096-brace-expansion-ii](https://github.com/raushandeveloper/java-problem-solving/tree/master/1096-brace-expansion-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/raushandeveloper/java-problem-solving/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/raushandeveloper/java-problem-solving/tree/master/1357-apply-discount-every-n-orders) |
 | [1386-cinema-seat-allocation](https://github.com/raushandeveloper/java-problem-solving/tree/master/1386-cinema-seat-allocation) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/raushandeveloper/java-problem-solving/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -188,6 +190,7 @@
 |  |
 | ------- |
 | [1096-brace-expansion-ii](https://github.com/raushandeveloper/java-problem-solving/tree/master/1096-brace-expansion-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/raushandeveloper/java-problem-solving/tree/master/1202-smallest-string-with-swaps) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/raushandeveloper/java-problem-solving/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/raushandeveloper/java-problem-solving/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/raushandeveloper/java-problem-solving/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -205,6 +208,7 @@
 |  |
 | ------- |
 | [0841-keys-and-rooms](https://github.com/raushandeveloper/java-problem-solving/tree/master/0841-keys-and-rooms) |
+| [1202-smallest-string-with-swaps](https://github.com/raushandeveloper/java-problem-solving/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/raushandeveloper/java-problem-solving/tree/master/1254-number-of-closed-islands) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/raushandeveloper/java-problem-solving/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3310-remove-methods-from-project](https://github.com/raushandeveloper/java-problem-solving/tree/master/3310-remove-methods-from-project) |
@@ -216,6 +220,7 @@
 | [0301-remove-invalid-parentheses](https://github.com/raushandeveloper/java-problem-solving/tree/master/0301-remove-invalid-parentheses) |
 | [0841-keys-and-rooms](https://github.com/raushandeveloper/java-problem-solving/tree/master/0841-keys-and-rooms) |
 | [1096-brace-expansion-ii](https://github.com/raushandeveloper/java-problem-solving/tree/master/1096-brace-expansion-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/raushandeveloper/java-problem-solving/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/raushandeveloper/java-problem-solving/tree/master/1254-number-of-closed-islands) |
 | [3310-remove-methods-from-project](https://github.com/raushandeveloper/java-problem-solving/tree/master/3310-remove-methods-from-project) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/raushandeveloper/java-problem-solving/tree/master/3568-minimum-moves-to-clean-the-classroom) |
@@ -253,6 +258,7 @@
 | [1096-brace-expansion-ii](https://github.com/raushandeveloper/java-problem-solving/tree/master/1096-brace-expansion-ii) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/raushandeveloper/java-problem-solving/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/raushandeveloper/java-problem-solving/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
+| [1202-smallest-string-with-swaps](https://github.com/raushandeveloper/java-problem-solving/tree/master/1202-smallest-string-with-swaps) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/raushandeveloper/java-problem-solving/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/raushandeveloper/java-problem-solving/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/raushandeveloper/java-problem-solving/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -404,6 +410,7 @@
 ## Union-Find
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/raushandeveloper/java-problem-solving/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/raushandeveloper/java-problem-solving/tree/master/1254-number-of-closed-islands) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/raushandeveloper/java-problem-solving/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2076-process-restricted-friend-requests](https://github.com/raushandeveloper/java-problem-solving/tree/master/2076-process-restricted-friend-requests) |
