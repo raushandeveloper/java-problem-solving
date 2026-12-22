@@ -183,6 +183,7 @@
 | [3471-find-the-largest-almost-missing-integer](https://github.com/raushandeveloper/java-problem-solving/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3483-unique-3-digit-even-numbers](https://github.com/raushandeveloper/java-problem-solving/tree/master/3483-unique-3-digit-even-numbers) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/raushandeveloper/java-problem-solving/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/raushandeveloper/java-problem-solving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/raushandeveloper/java-problem-solving/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/raushandeveloper/java-problem-solving/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/raushandeveloper/java-problem-solving/tree/master/3718-smallest-missing-multiple-of-k) |
@@ -203,6 +204,7 @@
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/raushandeveloper/java-problem-solving/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/raushandeveloper/java-problem-solving/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/raushandeveloper/java-problem-solving/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/raushandeveloper/java-problem-solving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/raushandeveloper/java-problem-solving/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3731-find-missing-elements](https://github.com/raushandeveloper/java-problem-solving/tree/master/3731-find-missing-elements) |
 | [3886-sum-of-sortable-integers](https://github.com/raushandeveloper/java-problem-solving/tree/master/3886-sum-of-sortable-integers) |
@@ -282,6 +284,7 @@
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/raushandeveloper/java-problem-solving/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/raushandeveloper/java-problem-solving/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/raushandeveloper/java-problem-solving/tree/master/3348-smallest-divisible-digit-product-ii) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/raushandeveloper/java-problem-solving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/raushandeveloper/java-problem-solving/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/raushandeveloper/java-problem-solving/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/raushandeveloper/java-problem-solving/tree/master/3863-minimum-operations-to-sort-a-string) |
@@ -308,6 +311,7 @@
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/raushandeveloper/java-problem-solving/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/raushandeveloper/java-problem-solving/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/raushandeveloper/java-problem-solving/tree/master/3348-smallest-divisible-digit-product-ii) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/raushandeveloper/java-problem-solving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/raushandeveloper/java-problem-solving/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/raushandeveloper/java-problem-solving/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/raushandeveloper/java-problem-solving/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -389,6 +393,7 @@
 |  |
 | ------- |
 | [2029-stone-game-ix](https://github.com/raushandeveloper/java-problem-solving/tree/master/2029-stone-game-ix) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/raushandeveloper/java-problem-solving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/raushandeveloper/java-problem-solving/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 ## Simulation
 |  |
