@@ -82,6 +82,7 @@
 | [0007-reverse-integer](https://github.com/raushandeveloper/java-problem-solving/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/raushandeveloper/java-problem-solving/tree/master/0009-palindrome-number) |
 | [0231-power-of-two](https://github.com/raushandeveloper/java-problem-solving/tree/master/0231-power-of-two) |
+| [0319-bulb-switcher](https://github.com/raushandeveloper/java-problem-solving/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/raushandeveloper/java-problem-solving/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0486-predict-the-winner](https://github.com/raushandeveloper/java-problem-solving/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/raushandeveloper/java-problem-solving/tree/master/0509-fibonacci-number) |
@@ -582,4 +583,8 @@
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/raushandeveloper/java-problem-solving/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/raushandeveloper/java-problem-solving/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
