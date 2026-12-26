@@ -58,6 +58,7 @@
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/raushandeveloper/java-problem-solving/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/raushandeveloper/java-problem-solving/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/raushandeveloper/java-problem-solving/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/raushandeveloper/java-problem-solving/tree/master/3842-toggle-light-bulbs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/raushandeveloper/java-problem-solving/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/raushandeveloper/java-problem-solving/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3886-sum-of-sortable-integers](https://github.com/raushandeveloper/java-problem-solving/tree/master/3886-sum-of-sortable-integers) |
@@ -193,6 +194,7 @@
 | [3718-smallest-missing-multiple-of-k](https://github.com/raushandeveloper/java-problem-solving/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/raushandeveloper/java-problem-solving/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3731-find-missing-elements](https://github.com/raushandeveloper/java-problem-solving/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/raushandeveloper/java-problem-solving/tree/master/3842-toggle-light-bulbs) |
 | [3934-smallest-unique-subarray](https://github.com/raushandeveloper/java-problem-solving/tree/master/3934-smallest-unique-subarray) |
 ## Sorting
 |  |
@@ -211,6 +213,7 @@
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/raushandeveloper/java-problem-solving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/raushandeveloper/java-problem-solving/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3731-find-missing-elements](https://github.com/raushandeveloper/java-problem-solving/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/raushandeveloper/java-problem-solving/tree/master/3842-toggle-light-bulbs) |
 | [3886-sum-of-sortable-integers](https://github.com/raushandeveloper/java-problem-solving/tree/master/3886-sum-of-sortable-integers) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/raushandeveloper/java-problem-solving/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Depth-First Search
@@ -410,6 +413,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/raushandeveloper/java-problem-solving/tree/master/2295-replace-elements-in-an-array) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/raushandeveloper/java-problem-solving/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3360-stone-removal-game](https://github.com/raushandeveloper/java-problem-solving/tree/master/3360-stone-removal-game) |
+| [3842-toggle-light-bulbs](https://github.com/raushandeveloper/java-problem-solving/tree/master/3842-toggle-light-bulbs) |
 ## Binary Search
 |  |
 | ------- |
