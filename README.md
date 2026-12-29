@@ -91,6 +91,7 @@
 | [0509-fibonacci-number](https://github.com/raushandeveloper/java-problem-solving/tree/master/0509-fibonacci-number) |
 | [0672-bulb-switcher-ii](https://github.com/raushandeveloper/java-problem-solving/tree/master/0672-bulb-switcher-ii) |
 | [0877-stone-game](https://github.com/raushandeveloper/java-problem-solving/tree/master/0877-stone-game) |
+| [1137-n-th-tribonacci-number](https://github.com/raushandeveloper/java-problem-solving/tree/master/1137-n-th-tribonacci-number) |
 | [1140-stone-game-ii](https://github.com/raushandeveloper/java-problem-solving/tree/master/1140-stone-game-ii) |
 | [1201-ugly-number-iii](https://github.com/raushandeveloper/java-problem-solving/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/raushandeveloper/java-problem-solving/tree/master/1352-product-of-the-last-k-numbers) |
@@ -130,6 +131,7 @@
 | [0678-valid-parenthesis-string](https://github.com/raushandeveloper/java-problem-solving/tree/master/0678-valid-parenthesis-string) |
 | [0877-stone-game](https://github.com/raushandeveloper/java-problem-solving/tree/master/0877-stone-game) |
 | [0940-distinct-subsequences-ii](https://github.com/raushandeveloper/java-problem-solving/tree/master/0940-distinct-subsequences-ii) |
+| [1137-n-th-tribonacci-number](https://github.com/raushandeveloper/java-problem-solving/tree/master/1137-n-th-tribonacci-number) |
 | [1140-stone-game-ii](https://github.com/raushandeveloper/java-problem-solving/tree/master/1140-stone-game-ii) |
 | [1406-stone-game-iii](https://github.com/raushandeveloper/java-problem-solving/tree/master/1406-stone-game-iii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/raushandeveloper/java-problem-solving/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -513,6 +515,7 @@
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/raushandeveloper/java-problem-solving/tree/master/0509-fibonacci-number) |
+| [1137-n-th-tribonacci-number](https://github.com/raushandeveloper/java-problem-solving/tree/master/1137-n-th-tribonacci-number) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/raushandeveloper/java-problem-solving/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Heap (Priority Queue)
 |  |
