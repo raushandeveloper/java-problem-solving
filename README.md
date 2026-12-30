@@ -25,6 +25,7 @@
 | [1872-stone-game-viii](https://github.com/raushandeveloper/java-problem-solving/tree/master/1872-stone-game-viii) |
 | [1882-process-tasks-using-servers](https://github.com/raushandeveloper/java-problem-solving/tree/master/1882-process-tasks-using-servers) |
 | [2029-stone-game-ix](https://github.com/raushandeveloper/java-problem-solving/tree/master/2029-stone-game-ix) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/raushandeveloper/java-problem-solving/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/raushandeveloper/java-problem-solving/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/raushandeveloper/java-problem-solving/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/raushandeveloper/java-problem-solving/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
@@ -181,6 +182,7 @@
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/raushandeveloper/java-problem-solving/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/raushandeveloper/java-problem-solving/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/raushandeveloper/java-problem-solving/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/raushandeveloper/java-problem-solving/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/raushandeveloper/java-problem-solving/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/raushandeveloper/java-problem-solving/tree/master/2295-replace-elements-in-an-array) |
 | [2747-count-zero-request-servers](https://github.com/raushandeveloper/java-problem-solving/tree/master/2747-count-zero-request-servers) |
@@ -289,6 +291,7 @@
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/raushandeveloper/java-problem-solving/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/raushandeveloper/java-problem-solving/tree/master/1844-replace-all-digits-with-characters) |
 | [1927-sum-game](https://github.com/raushandeveloper/java-problem-solving/tree/master/1927-sum-game) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/raushandeveloper/java-problem-solving/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/raushandeveloper/java-problem-solving/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/raushandeveloper/java-problem-solving/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/raushandeveloper/java-problem-solving/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -414,6 +417,7 @@
 |  |
 | ------- |
 | [2029-stone-game-ix](https://github.com/raushandeveloper/java-problem-solving/tree/master/2029-stone-game-ix) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/raushandeveloper/java-problem-solving/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/raushandeveloper/java-problem-solving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/raushandeveloper/java-problem-solving/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 ## Simulation
