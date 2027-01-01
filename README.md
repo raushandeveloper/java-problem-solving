@@ -99,6 +99,7 @@
 | [1401-circle-and-rectangle-overlapping](https://github.com/raushandeveloper/java-problem-solving/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1406-stone-game-iii](https://github.com/raushandeveloper/java-problem-solving/tree/master/1406-stone-game-iii) |
 | [1510-stone-game-iv](https://github.com/raushandeveloper/java-problem-solving/tree/master/1510-stone-game-iv) |
+| [1518-water-bottles](https://github.com/raushandeveloper/java-problem-solving/tree/master/1518-water-bottles) |
 | [1563-stone-game-v](https://github.com/raushandeveloper/java-problem-solving/tree/master/1563-stone-game-v) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/raushandeveloper/java-problem-solving/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/raushandeveloper/java-problem-solving/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
@@ -424,6 +425,7 @@
 ## Simulation
 |  |
 | ------- |
+| [1518-water-bottles](https://github.com/raushandeveloper/java-problem-solving/tree/master/1518-water-bottles) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/raushandeveloper/java-problem-solving/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/raushandeveloper/java-problem-solving/tree/master/2295-replace-elements-in-an-array) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/raushandeveloper/java-problem-solving/tree/master/3069-distribute-elements-into-two-arrays-i) |
